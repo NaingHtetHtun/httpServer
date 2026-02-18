@@ -1,0 +1,35 @@
+:root {
+  --bg: #0f172a;
+  --fg: #e2e8f0;
+  --muted: #94a3b8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at top, #1e293b, #0f172a);
+  color: var(--fg);
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.page {
+  text-align: center;
+  padding: 2rem;
+}
+
+h1 {
+  font-size: 3rem;
+  margin: 0 0 0.5rem 0;
+  letter-spacing: 0.08em;
+}
+
+p {
+  margin: 0;
+  color: var(--muted);
+}
